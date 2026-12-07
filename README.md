@@ -41,4 +41,4 @@
 1. Clone this repository:
 ```bash
 git clone [https://github.com/YOUR_USERNAME/QuRAMSearch.git](https://github.com/YOUR_USERNAME/QuRAMSearch.git)
-cd QuRAMSearch
+python3 QuRAM-search.py
