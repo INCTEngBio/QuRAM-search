@@ -1,4 +1,4 @@
-# QuRAMSearch: Quantum-Assisted Genomic Pattern Search and Scar Identification
+# QuRAMSearch: Quantum-Assisted Genomic Pattern Search and Targets Identification
 
 **QuRAMSearch** is a hybrid bioinformatics and quantum computing tool engineered to scan genomic databases and locate target sequence motifs (scars) with high fidelity. By combining classical sliding-window alignment with quantum state encoding and Grover amplitude amplification, the software identifies optimal genomic anchoring sites while mitigating false-positive alignments and memory bottlenecks.
 
