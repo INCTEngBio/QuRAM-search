@@ -29,10 +29,10 @@
 ## 📦 Requirements and Dependencies
 
 * **Python 3.8+**
-* [Qiskit](https://qiskit.org/)[cite: 4, 10]
-* [Qiskit Aer](https://github.com/Qiskit/qiskit-aer)[cite: 2, 3]
-* [NumPy](https://numpy.org/)[cite: 2, 3]
-* [Matplotlib](https://matplotlib.org/)[cite: 2, 3]
+* [Qiskit](https://qiskit.org/)
+* [Qiskit Aer](https://github.com/Qiskit/qiskit-aer)
+* [NumPy](https://numpy.org/)
+* [Matplotlib](https://matplotlib.org/)
 
 ---
 
