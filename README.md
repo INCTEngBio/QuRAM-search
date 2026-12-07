@@ -36,7 +36,7 @@
 
 ---
 
-## 💻 Installation
+## 💻 Installation and Run
 
 1. Clone this repository:
 ```bash
