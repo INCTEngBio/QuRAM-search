@@ -8,20 +8,6 @@
 
 **QuRAM-search** is a deterministic, scalable hybrid quantum–classical genomic search engine built on a **classical master–quantum slave Quantum Random Access Machine (QRAM)** architecture with localized **Quantum Read-Only Memory (QROM)** circuit virtualization. Designed to handle genomes of arbitrary size (from kilobases to gigabases) without out-of-memory (OOM) exhaustion, it combines disk-streamed exact and NumPy-vectorized Hamming pre-screening with a 12-qubit Indexed Grover QROM search circuit benchmarked under both noise-free and realistic NISQ hardware noise models.
 
----
-
-## 🏗️ Architecture
-
-
-    A[Genome FASTA/TXT<br/>kb, Mb, Gb+] -->|16-MB Blocks<br/>O&#40;1&#41; RAM| B[Classical Master<br/>Exact + 2-Mb Vectorized Hamming]
-    B -->|Quantum Chunking<br/>N = 16 Windows| C[12-Qubit Quantum Slave<br/>4 Addr + 8 Data Qubits]
-    C -->|U_DB Load & Blind Oracle d<=t<br/>Exact Uncomputation U_DB†| D[Grover Amplification<br/>k = 0..8, 2048 Shots]
-    D --> E[Ideal AerSimulator<br/>vs. NISQ NoiseModel]
-    E --> F[analysis_result.txt<br/>OpenQASM & 3 PNG Plots]
-```
-
----
-
 ## ✨ Key Features
 
 * **Unlimited Constant-Memory Streaming ($O(1)$ RAM):** Reads `.fasta` and `.txt` files directly from disk in fixed **16-MB blocks** with an $L_{\max} - 1$ boundary overlap buffer so target motifs spanning block transitions are never missed.
