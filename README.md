@@ -98,10 +98,10 @@ Run the script from your activated environment:
 
 ```bash
 # Linux / Ubuntu
-python3 QuRAM_search.py
+python3 QuRAM-search.py
 
 # Windows
-python QuRAM_search.py
+python QuRAM-search.py
 ```
 
 ### Step 1 — Select the Data Entry Mode
