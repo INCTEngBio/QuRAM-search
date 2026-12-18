@@ -12,8 +12,7 @@
 
 ## 🏗️ Architecture
 
-```mermaid
-flowchart LR
+
     A[Genome FASTA/TXT<br/>kb, Mb, Gb+] -->|16-MB Blocks<br/>O&#40;1&#41; RAM| B[Classical Master<br/>Exact + 2-Mb Vectorized Hamming]
     B -->|Quantum Chunking<br/>N = 16 Windows| C[12-Qubit Quantum Slave<br/>4 Addr + 8 Data Qubits]
     C -->|U_DB Load & Blind Oracle d<=t<br/>Exact Uncomputation U_DB†| D[Grover Amplification<br/>k = 0..8, 2048 Shots]
